@@ -1,0 +1,261 @@
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(32, 71%, 86%);
+    --Stone-900: hsl(24, 5%, 18%);
+    --Brown-800: hsl(14, 45%, 36%);
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(336, 14%, 79%);
+    --head-family: 'Young Serif', san-serif;}
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      
+    }
+    body
+    {
+      width: 100vw;
+      height: 100vh;
+      background-color: var(--Stone-100);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+    }
+    .container{
+      width: 100%;
+      max-width: 45em;
+      height: auto;
+      background-color: white;
+      margin-top: 2.5rem;
+      padding: 1.75rem;
+      border-radius: 20px;
+      gap: 1.5rem;
+
+    }
+
+    .header img {
+      width: 100%;
+      border-radius: 0.5rem;
+      margin-bottom: 1.5rem;
+
+    }
+    .header h1{
+      font-family: 'Young Serif', san-serif;
+      font-weight: 500;
+      margin-bottom: 1rem;
+
+
+    }
+    .header p{
+      font-family: 'Outfit', sans-serif;
+      opacity: 0.7;
+
+    }
+    .preparation {
+      background-color: var(--Rose-50);
+      margin-top: 1rem;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      line-height: 2;
+    }
+
+    .preparation h2 {
+      font-family:'Young Serif', san-serif ;
+      color: var(--Rose-800);
+
+
+    }
+
+    .preparation li{
+      font-family: 'Outfit', sans-serif;
+      padding-left: 0.7rem;
+      opacity: 0.8;
+
+    }
+    .preparation li::marker{
+      color: var(--Rose-800);
+    }
+
+
+    .ngredients{
+      margin-top: 1rem;
+      line-height: 1.6;
+      border-bottom: 1px solid black;
+      padding-bottom: 2rem;
+    }
+
+    .ngredients h1{
+      color: var(--Brown-800);
+      font-family: 'Young Serif', sans-serif;
+      font-weight: 500;
+
+    }
+
+
+    .ngredients li{
+      font-family: 'Outfit', sans-serif;
+      padding-left: o.7rem;
+      opacity: 0.8;
+    }
+
+
+
+    .ngredients ul {
+      padding-left: 1rem;
+    }
+
+
+    .ngredients li::marker{
+      color: var(--Brown-800);
+    }
+
+
+.instructions {
+    margin-top: 1rem;
+    line-height: 1.6;
+      border-bottom: 1px solid black
+    }
+
+    .instructions h1 {
+    font-family: 'Young Serif', sans-serif;
+    font-weight: 500;
+    color: var(--Brown-800);
+}
+
+.instructions li {
+    font-family: 'Outfit', sans-serif;
+    padding-left:0.5rem;
+}
+
+strong{
+    font-weight: 550;
+}
+
+.instructions li::marker{
+    color: var(--Brown-800);
+    font-weight: 600;
+}
+
+.instructions ol{
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+
+.nutrition{
+    margin-top: 1rem;
+    line-height: 1.6;
+}
+
+
+.nutrition h1{
+    font-family: 'Young Serif', sans-serif;
+    font-weight: 550;
+    color: var(--Brown-800);
+}
+
+.nutrition p{
+    font-family: 'Outfit', sans-serif;
+    opacity: 0.8;
+    margin-top: 0.5rem;
+}
+
+
+.nutrition table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+
+
+.nutrition td{
+    border-bottom: 1px solid black;
+    padding: 12px 0px;
+    font-family: 'Outfit', sans-serif;
+}
+
+
+
+.nutrition td:nth-child(2){
+    color: var(--Brown-800);
+    font-weight: 700;
+}
+
+.nutrition table tr:last-child td{
+    border-bottom: none;
+}
+
+.cred{
+    font-family: 'Outfit', sans-serif;
+    margin-top: 0.5rem;
+    opacity: 0.75;
+}
+
+@media (max-width: 375px) {
+    .container {
+        width: 90%;
+        padding: 1.25rem;
+        margin-top: 1.5rem;
+    }
+
+    .header img {
+        border-radius: 0.35rem;
+        margin-bottom: 1rem;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .header p {
+        font-size: 0.9rem;
+    }
+
+    .preparation {
+        padding: 1rem;
+        font-size: 0.95rem;
+    }
+
+    .preparation h2 {
+        font-size: 1.1rem;
+    }
+
+    .ingredients h1,
+    .instructions h1,
+    .nutrition h1 {
+        font-size: 1.3rem;
+    }
+
+    .ingredients li,
+    .instructions li,
+    .preparations li,
+    .nutrition p,
+    .nutrition td {
+        font-size: 0.95rem;
+    }
+
+    .instructions ol {
+        padding-left: 0.8rem;
+    }
+
+    .ingredients ul {
+        padding-left: 0.8rem;
+    }
+
+    .nutrition table {
+        font-size: 0.9rem;
+    }
+
+    .nutrition td {
+        padding: 10px 0;
+    }
+
+    .cred {
+        font-size: 0.85rem;
+        text-align: center;
+    }
+}
